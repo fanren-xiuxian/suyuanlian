@@ -1,0 +1,16 @@
+{
+  "name": "suyuan-lian",
+  "version": "0.1.0",
+  "private": true,
+  "description": "自贸港商品溯源联盟链：JS 区块链端 + Node.js 后端 + Vue3 前端",
+  "scripts": {
+    "install:all": "npm --prefix blockchain install && npm --prefix backend install && npm --prefix frontend install",
+    "start": "node scripts/qidong-quanwang.js",
+    "yanzheng": "node scripts/yanzheng-quanwang.js",
+    "shuru": "npm --prefix blockchain run shuru",
+    "ceshi:backend": "npm --prefix backend run ceshi",
+    "zonghe": "npm --prefix backend run zonghe",
+    "frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}

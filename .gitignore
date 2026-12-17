@@ -1,0 +1,16 @@
+node_modules/
+package-lock.json
+
+# 运行期数据：链账本、业务数据
+blockchain/data/
+backend/data/
+
+# 密钥：角色私钥 + 链端公钥白名单（首次启动自动生成）
+blockchain/keys/
+backend/keys/
+
+# 前端构建产物
+frontend/dist/
+
+*.log
+.DS_Store
